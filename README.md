@@ -87,3 +87,4 @@ Proyecto de equipo de DAM centrado en el desarrollo de una aplicación en Kotlin
 
 - **Email:** nataliamcosme@hotmail.com
 - **GitHub:** [@natalialmi43](https://github.com/natalialmi43)
+- **LinkedIn:** [@Natalia Martín Cosme](https://www.linkedin.com/in/natalia-mart%C3%ADn-cosme-904a6b20b/)
