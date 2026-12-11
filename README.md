@@ -8,7 +8,7 @@ Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)
 
 📍 Ávila, España · Abierta a oportunidades
 
-[GitHub](https://github.com/natalialmi43) · [Email](mailto:nataliamcosme@hotmail.com)
+[Email](mailto:nataliamcosme@hotmail.com)
 
 </div>
 
