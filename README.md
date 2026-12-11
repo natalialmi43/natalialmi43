@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Code. Learn. Build.">
-</div>
-
-<div align="center">
 
 # Natalia Martín
 
